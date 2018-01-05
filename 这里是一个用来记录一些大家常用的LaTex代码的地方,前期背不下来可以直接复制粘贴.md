@@ -1,7 +1,6 @@
 # LaTeX常用命令复制用
 
-[toc] 
-`adsfasdf`
+
 
 ##### 添加jpg,png图片
 
