@@ -2,9 +2,10 @@
 
 [toc] 
 
+
 ##### 添加jpg,png图片
 
-    \includegraphics[width=1.20in,height=2.10in]{./图片名称}
+    \includegraphics[width=1.20in,height=2.10in]{./图片名称}____
 ##### 分段函数
 ```
 \begin{equation*}
