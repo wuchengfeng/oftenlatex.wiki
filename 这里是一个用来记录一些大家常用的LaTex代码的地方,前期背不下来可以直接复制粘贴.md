@@ -1,11 +1,11 @@
 # LaTeX常用命令复制用
 
 [toc] 
-
+`adsfasdf`
 
 ##### 添加jpg,png图片
 
-    \includegraphics[width=1.20in,height=2.10in]{./图片名称}____
+    \includegraphics[width=1.20in,height=2.10in]{./图片名称}
 ##### 分段函数
 ```
 \begin{equation*}
