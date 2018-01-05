@@ -1,3 +1,0 @@
-这里用来沉淀高中数学老师需要用的所有LaTex技巧.欢迎大家加入项目
-
-1.[常用不好背的命令](https://github.com/wuchengfeng/oftenlatex/wiki/%E8%BF%99%E9%87%8C%E6%98%AF%E4%B8%80%E4%B8%AA%E7%94%A8%E6%9D%A5%E8%AE%B0%E5%BD%95%E4%B8%80%E4%BA%9B%E5%A4%A7%E5%AE%B6%E5%B8%B8%E7%94%A8%E7%9A%84LaTex%E4%BB%A3%E7%A0%81%E7%9A%84%E5%9C%B0%E6%96%B9,%E5%89%8D%E6%9C%9F%E8%83%8C%E4%B8%8D%E4%B8%8B%E6%9D%A5%E5%8F%AF%E4%BB%A5%E7%9B%B4%E6%8E%A5%E5%A4%8D%E5%88%B6%E7%B2%98%E8%B4%B4)
